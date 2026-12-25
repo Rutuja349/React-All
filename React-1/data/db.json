@@ -1,0 +1,40 @@
+{
+  "products": [
+    {
+      "id": 1001,
+      "name": "Basics to advance rect book",
+      "price": 3000,
+      "in_stock": true
+    },
+    {
+      "id": 1002,
+      "name": "Javascript book",
+      "price": 2500,
+      "in_stock": false
+    },
+    {
+      "id": 1003,
+      "name": "Backend Dev book file",
+      "price": 500,
+      "in_stock": true
+    },
+    {
+      "id": 1004,
+      "name": "Javascript videos",
+      "price": 900,
+      "in_stock": true
+    },
+    {
+      "id": 1005,
+      "name": "Advance Javascript videos",
+      "price": 970,
+      "in_stock": true
+    },
+    {
+      "id": 1006,
+      "name": "NodeJS Tutorials",
+      "price": 1220,
+      "in_stock": false
+    }
+  ]
+}
