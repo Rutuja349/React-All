@@ -1,14 +1,10 @@
-import React, { useEffect, useState } from "react";
+import React, { useState } from "react";
+import useFetch from "../hooks/useFetch";
 
 const ProductsList = () => {
-  const [products, setProducts] = useState([]);
   const [url, setUrl] = useState("http://localhost:3000/products");
 
-  useEffect(() => {
-    fetch(url)
-      .then((response) => response.json())
-      .then((data) => setProducts(data));
-  }, [url]);
+  const { data: products, loading, error } = useFetch(url);
 
   return (
     <div className="main">
@@ -22,7 +18,9 @@ const ProductsList = () => {
           Available Products
         </button>
       </div>
-      {products.map((product) => (
+      {loading && <p>Loading Products...</p>}
+      {error && <p>Not Found</p>}
+      {products && products.map((product) => (
         <div className="card" key={product.id}>
           <p className="id">{product.id}</p>
           <p className="name">{product.name}</p>
